@@ -183,4 +183,4 @@ Also add the sensitivity table (`sensitivity_results.csv`) across lead times and
 
 ## Author
 
-`[Your name]` | [LinkedIn](https://linkedin.com/in/dsbharaj) | [GitHub](https://github.com/dsbharaj-blip)
+Deep Singh Bharaj | [LinkedIn](https://linkedin.com/in/dsbharaj) | [GitHub](https://github.com/dsbharaj-blip)
